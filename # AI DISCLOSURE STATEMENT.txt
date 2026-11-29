@@ -1,0 +1,32 @@
+# AI DISCLOSURE STATEMENT
+
+**Project Title:** SMARTFIND – IBA Sukkur Campus Lost & Found Management System  
+**Course:** Computer Programming (C++)  
+**Project Type:** Group Semester Project  
+**University:** IBA Sukkur  
+**Instructor:** M. Irfan Younas Mughal  
+**Project by:** Tooba khan
+
+## AI Tool Used
+
+ChatGPT (OpenAI)
+
+## Purpose of AI Assistance
+
+AI assistance was used during the development of this project to understand C++ programming concepts, improve code structure, solve programming errors, and prepare project documentation.
+
+## Areas of Assistance
+
+- Understanding C++ concepts, including structures, arrays, functions, loops, and file handling.
+- Understanding the logic of lost and found item management.
+- Improving searching and matching functionality.
+- Identifying and correcting programming errors.
+- Preparing the flowchart, sample output, README file, project report, and other documentation.
+
+## Student Contribution
+
+The project was reviewed, tested, and understood by the project members. Both members are responsible for understanding the implementation, testing the program, and presenting the project.
+
+## Declaration
+
+We declare that AI tools were used as a learning and assistance resource during this project. The use of AI has been acknowledged transparently, and we take responsibility for our submitted work.

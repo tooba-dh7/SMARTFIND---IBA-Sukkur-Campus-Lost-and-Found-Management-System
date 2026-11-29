@@ -1,0 +1,57 @@
+﻿# TEST CASES
+
+
+Project Title: SMARTFIND – IBA Sukkur Campus Lost & Found Management System
+
+
+
+The following test cases are used to check the functionality and correctness of the system.
+
+
+
+| Test Case | Test Scenario | Input | Expected Output |
+
+|---|---|---|---|
+
+| TC-01 | Student registration | Valid name, username and password | Student account is created successfully. |
+
+| TC-02 | Student login | Correct username and password | Login successful message is displayed. |
+
+| TC-03 | Login with incorrect details | Invalid username or password | Login failed message is displayed. |
+
+| TC-04 | Report a lost item | Item = Calculator, Category = Electronics | Lost item is reported successfully. |
+
+| TC-05 | Report a found item | Item = Water Bottle, Location = Library | Found item is reported successfully. |
+
+| TC-06 | Search for an existing item | Item name = Calculator | Matching item details are displayed. |
+
+| TC-07 | Search for a non-existing item | Item name = Laptop | Item not found message is displayed. |
+
+| TC-08 | Check possible matches | Similar item name, category and location | Possible matching items are displayed. |
+
+| TC-09 | Submit a claim | Select an available item and submit claim | Claim is submitted successfully with pending status. |
+
+| TC-10 | View personal reports | Student selects My Reports | Student's reported items are displayed. |
+
+| TC-11 | Admin reviews a claim | Admin selects a pending claim | Claim status is updated after admin decision. |
+
+| TC-12 | Manage item status | Admin changes item status | Item status is updated successfully. |
+
+| TC-13 | Edit own report | Student updates their item details | Report is updated successfully. |
+
+| TC-14 | Save and load records | Exit and restart program | Previously saved records are loaded from files. |
+
+| TC-15 | Enter invalid menu choice | Invalid menu option | Invalid choice message is displayed. |
+
+| TC-16 | Exit the system | Select Exit option | Thank-you message is displayed and program terminates. |
+
+
+
+## TESTING RESULT
+
+
+
+All the above test cases are designed to verify the main functions of the SMARTFIND system, including student registration, login, lost and found reporting, item searching, possible matching, claim submission, admin management, and file handling.
+
+
+The testing process helps ensure that the system performs its operations correctly and manages lost and found records efficiently.

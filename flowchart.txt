@@ -1,0 +1,50 @@
+﻿SMARTFIND – IBA Sukkur Campus Lost & Found Management System
+
+START
+|
+↓
+Initialize arrays and load saved records from files
+|
+↓
+Display Main Menu
+|
+↓
+Select Student or Admin
+|
+├── Student
+|      ↓
+|   Register / Login
+|      ↓
+|   Is login valid?
+|      ├── No → Return to Login
+|      └── Yes → Student Dashboard
+|                    |
+|                    ├── 1: Report Lost Item
+|                    ├── 2: Report Found Item
+|                    ├── 3: Search / View Items
+|                    ├── 4: Check Possible Matches
+|                    ├── 5: Submit Claim
+|                    └── 6: View / Edit Own Reports
+|
+└── Admin
+↓
+Enter Admin Credentials
+↓
+Is login valid?
+├── No → Return to Login
+└── Yes → Admin Dashboard
+|
+├── 1: View Users and Items
+├── 2: Manage Item Status
+├── 3: Review Claims
+└── 4: View Statistics
+
+↓
+Save / Update Records in Files
+|
+↓
+Is Exit Selected?
+├── No → Return to Main Menu
+└── Yes
+↓
+END

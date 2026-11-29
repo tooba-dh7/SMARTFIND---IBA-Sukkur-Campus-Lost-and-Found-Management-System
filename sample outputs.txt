@@ -1,0 +1,59 @@
+=== SMARTFIND - IBA Sukkur Campus ===
+
+1. Student Registration
+2. Student Login
+3. Admin Login
+0. Exit
+
+Enter choice: 2
+Enter Username: tooba
+Enter Password: ****
+
+Login successful!
+
+=== STUDENT DASHBOARD ===
+
+1. Report Lost Item
+2. Report Found Item
+3. View All Items
+4. Search Items
+5. Check Possible Matches
+6. Submit Claim
+7. View My Reports
+8. Edit My Report
+0. Logout
+
+Enter choice: 1
+Enter item name: Calculator
+Enter category: Electronics
+Enter color: Black
+Enter location: Computer Lab
+Enter date: 28-11-2026
+
+Lost item reported successfully!
+
+=== STUDENT DASHBOARD ===
+
+Enter choice: 3
+
+ID   Item Name       Category       Location       Status
+------------------------------------------------------------
+101  Calculator      Electronics    Computer Lab   OPEN
+102  Water Bottle    Accessories    Library        UNCLAIMED
+103  Notebook        Stationery     Classroom      OPEN
+
+=== STUDENT DASHBOARD ===
+
+Enter choice: 5
+Checking possible matches...
+Possible match found!
+Item: Calculator
+Location: Computer Lab
+
+=== STUDENT DASHBOARD ===
+
+Enter choice: 0
+
+Logged out successfully.
+
+Thank you for using SMARTFIND!

@@ -1,0 +1,75 @@
+﻿SMARTFIND – Project Vlog
+
+IBA Sukkur Campus Lost & Found Management System
+
+Scene 1: Introduction (0:00–1:00)
+
+Assalamualaikum everyone!
+
+My name is Tooba khan, and I am a Computer system engineer student at Sukkur IBA University.
+And today, I am going to present my Computer Programming project.
+
+The name of my project is SMARTFIND – IBA Sukkur Campus Lost & Found Management System.
+
+The main purpose of this project is to help students find their lost belongings and report found items easily.
+
+So, let's see how this project works!
+
+Scene 2: Project Design (1:00–2:00)
+
+Before starting the coding, I planned how my project would work.
+
+My project has two main users: Students and Admin.
+
+Students can report lost and found items, search for items, and submit claims.
+The admin can manage item records and check student claims.
+
+I used a structure named User, Item, and Claim to store different information.
+I also divided the program into different functions to make the code simple and organized.
+
+Scene 3: Live Program Demonstration (2:00–4:30)
+
+Now, let's see how my project works.
+
+[Show your program on the screen.]
+
+When I run the program, the main menu appears.
+
+First, a student can create an account or log in.
+After login, the student dashboard appears.
+Now, I will report a lost item. For example, a calculator.
+I enter its name, category, color, location, and date.
+The system saves the lost item record successfully.
+
+Next, I can report a found item and view all reported items.
+I can also search for an item and check possible matches.
+If I find my lost item, I can submit a claim.
+
+The admin can log in separately to manage item records and review claims.
+
+Scene 4: Code Explanation (4:30–6:00)
+
+Now, let's briefly understand the code.
+
+I developed this project using C++.
+I used structures to store user, item, and claim information.
+Arrays are used to store multiple records.
+Functions are used to perform different tasks.
+Loops and conditions help control the menu and program operations.
+I also used file handling to save records in text files.
+This allows the program to load previously saved data when it starts again.
+
+Scene 5: Learning Experience and Conclusion (6:00–7:00)
+
+While developing this project, I learned how to use different C++ programming concepts in a real-life problem.
+I also learned how to manage records, search for information, and use file handling.
+
+In the future, we can improve this project by adding a mobile application, online database, and notifications.
+
+Overall, SMARTFIND is a simple solution to help students manage lost and found items at IBA Sukkur Campus.
+
+This was my project.
+Thank you for watching!
+
+Allah Hafiz!
+
