@@ -1,0 +1,2 @@
+# SMARTFIND---IBA-Sukkur-Campus-Lost-and-Found-Management-System
+SMARTFIND is a C++-based Lost &amp; Found Management System developed for IBA Sukkur Campus. It helps students report lost and found items, search for belongings, find possible matches, and submit claims. Admins can manage item records and review claims. The project uses structures, arrays, functions, loops, searching, and file handling.
